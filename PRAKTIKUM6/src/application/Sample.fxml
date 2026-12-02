@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" fx:controller="application.SampleController">
+   <center>
+      <TableView fx:id="tblMhs" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+        <columns>
+          <TableColumn fx:id="colNIM" prefWidth="75.0" text="NIM" />
+          <TableColumn fx:id="colName" prefWidth="75.0" text="Nama" />
+        </columns>
+      </TableView>
+   </center>
+</BorderPane>
